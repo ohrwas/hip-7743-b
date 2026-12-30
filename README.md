@@ -2,7 +2,7 @@
 
 HIP 7743 (GJ 65.2) is an orange dwarf star 35 parsecs (115 light-years) away. Two public data sets, HARPS velocities and Gaia DR4 positions, show it moving as if a planet slightly heavier than Jupiter circles it every 4.3 years.
 
-The planet candidate's entry is on Skydex: [skydex.org/hip-7743-b-candidate](https://skydex.org/hip-7743-b-candidate). This repository holds the code and results behind it.
+The Skydex entry is at [skydex.org/hip-7743-b-candidate](https://skydex.org/hip-7743-b-candidate). This repository holds the code and results behind it.
 
 ![HARPS velocities of HIP 7743 with the fitted orbit](results/velocities.png)
 
