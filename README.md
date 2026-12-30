@@ -32,6 +32,8 @@ pip install -r requirements.txt
 
 The download took under two minutes when tested, and the rest just over a minute on four cores.
 
+The fits and shuffles use random draws, so a few numbers here differ slightly from the Skydex page: the top of the tilt range is 75 degrees instead of 74, the top of the size ratio is 1.33 instead of 1.37, and the best Gaia shuffle is 68 instead of 85.
+
 | Step | What it does |
 |---|---|
 | `download.py` | Gets the Gaia epoch astrometry, the HARPS-RVBank velocities and 16 HARPS spectra |
@@ -70,3 +72,7 @@ HARPS spectra from August and September 2026 exist and become public in 2027. Th
 - Based on data obtained from the ESO Science Archive Facility under programmes 072.C-0488, 090.C-0421, 091.C-0034, 196.C-1006, 0101.C-0379, 0102.C-0558, 0103.C-0432, 106.21R4 and 108.222V.
 - [HARPS-RVBank](https://github.com/3fon3fonov/HARPS_RVBank) version 2: Trifonov et al. 2020; Perdelwitz et al. 2024.
 - This work uses data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC).
+
+## License
+
+The code is under the [MIT license](LICENSE). The HARPS and Gaia data it downloads keep their own terms.
