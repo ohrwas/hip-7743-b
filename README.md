@@ -1,4 +1,4 @@
-# HIP 7743 b: code for a giant planet candidate
+# HIP 7743 b: code and results
 
 HIP 7743 (GJ 65.2) is an orange dwarf star 35 parsecs (115 light-years) away. Two public data sets, HARPS velocities and Gaia DR4 positions, show it moving as if a planet slightly heavier than Jupiter circles it every 4.3 years.
 
