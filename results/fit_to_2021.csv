@@ -1,0 +1,17 @@
+quantity,p05,p50,p95,velocities
+period_yr,4.3,4.4,5.0,template velocities
+eccentricity,0.0,0.1,0.205,template velocities
+mass_mjup,1.181,1.3957,1.6306,template velocities
+tilt_deg,61.0555,68.9097,76.4524,template velocities
+K_ms,21.3453,24.589,28.9315,template velocities
+orbit_mas,0.1051,0.1284,0.1572,template velocities
+size_ratio,0.7129,0.887,1.1525,template velocities
+direction_deg,-14.9275,6.6032,22.5215,template velocities
+period_yr,4.3,4.9,5.0,HARPS pipeline
+eccentricity,0.0,0.1,0.2,HARPS pipeline
+mass_mjup,1.2197,1.434,1.6371,HARPS pipeline
+tilt_deg,61.8456,69.4076,76.5005,HARPS pipeline
+K_ms,25.5237,28.2776,31.9403,HARPS pipeline
+orbit_mas,0.1145,0.1377,0.1583,HARPS pipeline
+size_ratio,0.8521,1.0162,1.2743,HARPS pipeline
+direction_deg,-20.1134,-7.9409,18.2763,HARPS pipeline
